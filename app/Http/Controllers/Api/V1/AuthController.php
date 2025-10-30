@@ -21,6 +21,11 @@ class AuthController extends Controller
 
     /**
      * Register new user
+     * 
+     * @unauthenticated
+     * 
+     * @param Request $request
+     * @return \Illuminate\Http\JsonResponse
      */
     public function register(Request $request)
     {
@@ -91,6 +96,11 @@ class AuthController extends Controller
 
     /**
      * Login user
+     * 
+     * @unauthenticated
+     * 
+     * @param Request $request
+     * @return \Illuminate\Http\JsonResponse
      */
     public function login(Request $request)
     {
